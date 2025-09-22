@@ -1,3 +1,6 @@
+![UjiCache banner](assets/ujicache-banner-light.svg#gh-light-mode-only)
+![UjiCache banner](assets/ujicache-banner-dark.svg#gh-dark-mode-only)
+
 # UjiCache
 
 > **Ceremony‑grade caching.** Minimal, educational KV store you’ll build in 8 weeks. Not affiliated with Redis™.

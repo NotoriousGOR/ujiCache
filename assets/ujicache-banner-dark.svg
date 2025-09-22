@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400" role="img" aria-label="UjiCache banner dark">
+  <defs>
+    <linearGradient id="gLeafDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2F5D3A"/>
+      <stop offset="100%" stop-color="#8FBF57"/>
+    </linearGradient>
+    <pattern id="gridDark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#2F5D3A" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="400" fill="#1C1C1C"/>
+  <rect width="1600" height="400" fill="url(#gridDark)" opacity="0.35"/>
+  <!-- abstract chawan bowl -->
+  <ellipse cx="1200" cy="250" rx="280" ry="110" fill="url(#gLeafDark)" opacity="0.95"/>
+  <ellipse cx="1200" cy="210" rx="320" ry="52" fill="#E8F3D9" opacity="0.15"/>
+  <!-- foam strokes -->
+  <path d="M980 205 C 1040 195, 1100 195, 1160 205" stroke="#E8F3D9" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.25"/>
+  <path d="M1220 208 C 1280 198, 1340 198, 1420 208" stroke="#E8F3D9" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.25"/>
+  <!-- whisk marks -->
+  <g stroke="#C9A66B" stroke-width="12" stroke-linecap="round" opacity="0.9">
+    <path d="M1080 150 L1100 95"/>
+    <path d="M1110 148 L1135 92"/>
+    <path d="M1140 150 L1180 95"/>
+    <path d="M1300 150 L1260 95"/>
+    <path d="M1330 148 L1305 92"/>
+    <path d="M1360 150 L1340 95"/>
+  </g>
+  <!-- wordmark -->
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto" fill="#E8F3D9">
+    <text x="120" y="200" font-size="72" font-weight="800">UjiCache</text>
+    <text x="120" y="240" font-size="28" fill="#8FBF57" opacity="0.95">Ceremony-grade caching</text>
+  </g>
+</svg>

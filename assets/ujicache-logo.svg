@@ -1,0 +1,23 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="UjiCache Logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8FBF57"/>
+      <stop offset="100%" stop-color="#2F5D3A"/>
+    </linearGradient>
+  </defs>
+  <!-- chawan bowl -->
+  <ellipse cx="256" cy="300" rx="180" ry="80" fill="url(#g)" />
+  <ellipse cx="256" cy="260" rx="200" ry="40" fill="#E8F3D9"/>
+  <!-- foam strokes -->
+  <path d="M120 250 C 160 240, 200 240, 240 250" stroke="#E8F3D9" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M260 252 C 300 242, 340 242, 392 252" stroke="#E8F3D9" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- whisk mark (KV braces) -->
+  <path d="M180 180 L190 120" stroke="#C9A66B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M200 175 L215 115" stroke="#C9A66B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M220 175 L245 120" stroke="#C9A66B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M332 175 L307 120" stroke="#C9A66B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M352 175 L337 115" stroke="#C9A66B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M372 180 L362 120" stroke="#C9A66B" stroke-width="10" stroke-linecap="round"/>
+  <!-- name -->
+  <text x="256" y="430" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="40" fill="#1C1C1C">UjiCache</text>
+</svg>
